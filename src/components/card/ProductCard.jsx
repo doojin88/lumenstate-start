@@ -93,9 +93,8 @@ const ProductCard = forwardRef(function ProductCard({
       <Stack spacing={0.5} sx={{ pt: 1 }}>
         {/* 제품명 */}
         <Typography
-          variant="body2"
+          variant="subtitle2"
           sx={{
-            fontWeight: 500,
             color: 'text.primary',
           }}
         >

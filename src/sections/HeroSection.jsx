@@ -28,7 +28,7 @@ function HeroSection() {
         py: { xs: 10, md: 14 },
       }}
     >
-      {/* 첫 줄 — 좌측 정렬 */}
+      {/* 첫 줄 — 좌측 정렬 (vw: 뷰포트 가득 채우는 레퍼런스 디자인 요구사항) */}
       <Typography
         variant="h1"
         sx={{
@@ -41,7 +41,7 @@ function HeroSection() {
         Lumenstate,
       </Typography>
 
-      {/* 둘째 줄 — 우측 들여쓰기 (안티 패턴 스태거드) */}
+      {/* 둘째 줄 — 우측 들여쓰기 (vw: 안티 패턴 스태거드, 레퍼런스 디자인 요구사항) */}
       <Typography
         variant="h1"
         sx={{

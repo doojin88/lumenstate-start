@@ -11,15 +11,15 @@ export default {
         component: `
 ## ProductShowcaseSection
 
-제품 그리드 섹션. 15개 제품을 3열 그리드로 표시.
+풀블리드 제품 그리드 섹션. 15개 제품을 화면 전체 너비로 꽉 채운다.
 
 ### 구성
-- 섹션 타이틀 "Product Showcase"
-- LineGrid 3열(Desktop) / 1열(Mobile) 그리드
+- 풀블리드: 좌우 패딩 없이 화면 전체 너비 사용
+- LineGrid 3열(Desktop) / 2열(Mobile) 그리드
 - 각 셀에 ProductCard (hover 시 낮→밤 이미지 전환)
 
 ### 사용 컴포넌트
-- \`SectionContainer\` + \`LineGrid\` (container)
+- \`LineGrid\` (container, gap=0)
 - \`ProductCard\` (낮/밤 hover 전환)
         `,
       },
