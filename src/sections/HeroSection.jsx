@@ -1,17 +1,16 @@
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
-import { content } from '../data/content';
 
 /**
  * HeroSection 컴포넌트
  *
- * 랜딩페이지 첫 화면. 브랜드명과 태그라인을 중앙 정렬로 표시.
- * 충분한 수직 여백으로 화이트스페이스를 강조한다.
+ * 랜딩페이지 첫 화면. 뷰포트를 꽉 채우는 볼드 세리프 타이포그래피.
+ * 안티 패턴 레이아웃: 첫 줄 좌측 정렬, 둘째 줄 우측 들여쓰기로 시각적 긴장감 생성.
  *
  * 동작 방식:
- * 1. 화면 중앙에 브랜드명 "Lumenstate" 표시 (serif, h1)
- * 2. 아래에 태그라인 "Light defines the space." 표시 (serif, h5)
- * 3. 최소 100vh 높이로 전체 화면 점유
+ * 1. "Lumenstate," 첫 줄 — 좌측 정렬, 화면 너비를 채우는 초대형 세리프
+ * 2. "Light defines the space." 둘째 줄 — 우측 정렬, 들여쓰기된 스태거드 배치
+ * 3. 최소 100vh 높이, 하단에 충분한 여백
  *
  * Example usage:
  * <HeroSection />
@@ -23,32 +22,38 @@ function HeroSection() {
       sx={{
         display: 'flex',
         flexDirection: 'column',
-        alignItems: 'center',
         justifyContent: 'center',
         minHeight: '100vh',
-        px: { xs: 2, md: 4 },
-        textAlign: 'center',
+        px: { xs: 2, sm: 3, md: 5 },
+        py: { xs: 10, md: 14 },
       }}
     >
-      {/* 브랜드명 */}
+      {/* 첫 줄 — 좌측 정렬 */}
       <Typography
         variant="h1"
         sx={{
           color: 'text.primary',
+          fontSize: { xs: '14vw', md: '11vw' },
+          lineHeight: 1,
+          letterSpacing: '-0.04em',
         }}
       >
-        {content.hero.title}
+        Lumenstate,
       </Typography>
 
-      {/* 태그라인 */}
+      {/* 둘째 줄 — 우측 들여쓰기 (안티 패턴 스태거드) */}
       <Typography
-        variant="h5"
+        variant="h1"
         sx={{
-          color: 'text.secondary',
-          mt: 2,
+          color: 'text.primary',
+          fontSize: { xs: '10vw', md: '7.5vw' },
+          lineHeight: 1.1,
+          letterSpacing: '-0.03em',
+          textAlign: 'right',
+          mt: { xs: 1, md: 2 },
         }}
       >
-        {content.hero.subtitle}
+        Light defines the space.
       </Typography>
     </Box>
   );
